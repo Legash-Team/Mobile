@@ -1,8 +1,6 @@
 # Legash — Mobile Donor Application
 
-Legash is a Smart Blood Donation Management System designed to connect blood donors with hospitals and blood centers through a unified digital platform.
-
-This repository, **legash-mobile**, contains the Flutter mobile application developed exclusively for blood donors. It allows donors to register, manage their profiles, discover nearby blood centers, respond to blood requests, track donation history, receive notifications, and access blood donation and health-related information. Hospitals, blood centers, and super administrators operate through the separate web application.
+---
 
 ## Repository Information
 
@@ -109,13 +107,12 @@ flutter pub get
 
 ### Environment Configuration
 
-Configure the required Firebase and backend settings before running the application.
+Configure the required Firebase settings and ensure that the appropriate `google-services.json` file is available in the Android application configuration directory.
 
-Ensure that the appropriate `google-services.json` file is available in the Android application configuration directory.
-
-Configure the mobile application to communicate with the correct Legash Backend API URL.
-
-Never commit private credentials or sensitive configuration files to the repository.
+Configure the mobile application to communicate with the correct Legash Backend API URL in env file.
+```bash
+API_BASE_URL=backend_url
+```
 
 ### Running the Application
 
@@ -124,37 +121,3 @@ Start the application:
 ```bash
 flutter run
 ```
-
-## Backend Integration
-
-The mobile application communicates with the Legash Backend API through RESTful endpoints.
-
-The backend manages authentication, donor information, blood requests, donation records, compatibility matching, and other application business logic, while the mobile application provides the corresponding donor-facing interfaces.
-
-Firebase Cloud Messaging is used for push notification delivery, while local notification functionality supports on-device notification presentation.
-
-Ensure that the configured API URL points to the correct backend environment and that the backend server is accessible.
-
-## Testing
-
-Run Flutter static analysis:
-
-```bash
-flutter analyze
-```
-
-Run the automated test suite:
-
-```bash
-flutter test
-```
-
-Verify the affected mobile screens, API integrations, localization, notification behavior, and location-based functionality before submitting changes.
-
-## Git Workflow
-
-- Create a separate branch for each task.
-- Keep changes focused on the assigned mobile feature or fix.
-- Open a pull request for review by another mobile developer.
-- Run Flutter analysis and automated tests before merging.
-- Avoid committing directly to the main branch.

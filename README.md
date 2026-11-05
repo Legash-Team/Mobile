@@ -31,6 +31,46 @@
 - Local Notifications — On-device notification handling
 - Geolocation — Location-based blood center discovery
 
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+- Android emulator or physical Android device
+- Git
+
+### Installation
+
+Clone the repository and install dependencies:
+
+```bash
+git clone <mobile-repository-url>
+cd Mobile
+flutter pub get
+```
+
+### Environment Configuration
+
+Configure the required Firebase settings and ensure that the appropriate `google-services.json` file is available in the Android application configuration directory.
+
+Configure the mobile application to communicate with the correct Legash Backend API URL in env file.
+```bash
+API_BASE_URL=backend_url
+```
+
+### Running the Application
+
+Start the application:
+
+```bash
+flutter run
+```
+---
+
 ## Engineering Team & Responsibilities
 
 The mobile application is developed through collaboration between two engineers, with responsibilities covering donor onboarding, mobile feature development, user interface implementation, localization, location-based services, notifications, media rendering, and application performance.
@@ -84,40 +124,3 @@ The mobile application is developed through collaboration between two engineers,
 **Static Analysis:** Performs Flutter static analysis to identify potential code issues, maintain code quality, and support application reliability and maintainability.
 
 **Mobile Feature Integration:** Ensures that localization, geolocation, donor statistics, and notification features integrate properly with the existing mobile application architecture and backend services.
-
-## Getting Started
-
-### Prerequisites
-
-- Flutter SDK
-- Dart SDK
-- Android Studio or Visual Studio Code
-- Android emulator or physical Android device
-- Git
-
-### Installation
-
-Clone the repository and install dependencies:
-
-```bash
-git clone <mobile-repository-url>
-cd Mobile
-flutter pub get
-```
-
-### Environment Configuration
-
-Configure the required Firebase settings and ensure that the appropriate `google-services.json` file is available in the Android application configuration directory.
-
-Configure the mobile application to communicate with the correct Legash Backend API URL in env file.
-```bash
-API_BASE_URL=backend_url
-```
-
-### Running the Application
-
-Start the application:
-
-```bash
-flutter run
-```

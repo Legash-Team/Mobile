@@ -19,7 +19,6 @@ migrate_working_dir/
 .idea/
 
 # VS Code
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -59,7 +58,6 @@ android/build/
 
 # Sensitive files / Configs
 *.env
-.env*
 !.env.example
 pushNotifications/
 doc_2026-*
@@ -73,3 +71,5 @@ firebase_app_id_file.json
 *.keystore
 *.jks
 key.properties
+config.bat
+node_modules
